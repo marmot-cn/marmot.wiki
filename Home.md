@@ -3,7 +3,10 @@
 ## 目录
 
 * [框架简介](#abstract)
-* [环境搭建](./Environment.md)
+* [环境搭建](https://github.com/chloroplast1983/marmot/wiki/Environment)
+* [HelloWorld](https://github.com/chloroplast1983/marmot/wiki/HelloWorld)
+* [目录结构](https://github.com/chloroplast1983/marmot/wiki/Structure)
+* [规范](https://github.com/chloroplast1983/marmot/wiki/Rule)
 
 ## <a name="abstract">框架简介</a>
 
